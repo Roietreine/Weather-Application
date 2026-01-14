@@ -1,0 +1,14 @@
+# WeatherApp
+
+
+# Features
+- Clean Architecture
+- User Login & Sign Up
+- Weather Forecast Retrieval(API)
+- Dependency Injection using Hilt
+
+
+#Note
+api key is remove in gitignore.
+to get access i will send it and you can paste it on local.properties or secret.properties
+its under Project -> app ->
